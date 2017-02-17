@@ -34,3 +34,4 @@ app:cordova
 Laravel,现代化的PHP框架：http://www.golaravel.com/  
 vagrant,虚拟机管理软件，快速部署开发、测试环境：http://www.golaravel.com/laravel/docs/5.1/homestead/
 cordova,webapp打包框架:http://cordova.apache.org/
+Laravel, invite system:https://github.com/Atbox/invi-l5
